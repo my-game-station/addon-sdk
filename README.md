@@ -12,4 +12,4 @@ An add-on brings an emulator, a launcher, an extension or a recomp to [MyGS](htt
 its own repository, with its own licence, and talks to MyGS through a small adapter program.
 
 Until the SDK is here, [KytyPS5](https://github.com/my-game-station/kytyps5-gs) is a complete add-on to learn from:
-its `myextension.toml` describes it, and `kyty-ags-adapter` is its adapter.
+its `myextension.toml` describes it, and `kytyps5-adapter` is its adapter.
